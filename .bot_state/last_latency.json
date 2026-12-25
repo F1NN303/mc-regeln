@@ -1,1 +1,1 @@
-{"EU":{"min":8.4,"avg":9.6,"max":10.8,"jitter":1.2,"loss_pct":50},"NA":{"min":30.4,"avg":38.4,"max":46.4,"jitter":8.0,"loss_pct":50},"ASIA":{"min":6.2,"avg":49.8,"max":93.3,"jitter":43.5,"loss_pct":50}}
+{"EU":{"min":89.6,"avg":103.8,"max":117.9,"jitter":14.2,"loss_pct":50},"NA":{"min":80.6,"avg":82.0,"max":83.5,"jitter":1.5,"loss_pct":50},"ASIA":{"min":80.8,"avg":85.2,"max":89.7,"jitter":4.5,"loss_pct":50}}
